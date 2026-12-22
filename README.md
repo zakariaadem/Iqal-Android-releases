@@ -14,7 +14,9 @@ This repository only holds the download. Get the APK from the
 - Needs **Android 11 or newer**.
 - Free, no account, no ads, no tracking. See the [privacy policy](privacy-policy.md).
 - English and Arabic.
-- Version 0.4.15.
+- Needs **Microsoft Edge** (free, from Play Store) to open websites while a block
+  that blocks websites is on.
+- Version 0.4.17.
 
 ## Install
 
@@ -62,8 +64,9 @@ If something goes wrong, Iqal explains why in plain words. Under
 - **Getting out:** when no lock is running, open Iqal's **Settings** (the gear
   at the top) and tap **Stop being the manager** at the bottom. After that Iqal
   can be uninstalled like any other app.
-- Websites are blocked in **Chrome**. Other browsers are switched off while a
-  block that blocks websites is on (they do not take Iqal's list).
+- Websites are blocked in **Microsoft Edge**. Every other browser, Chrome too, is
+  switched off while a block that blocks websites is on. Install Edge first, and
+  choose it under *Browser app* in Android's settings, so links open in it.
 - **Debugging:** while a lock runs, USB and wireless debugging are switched off,
   unless you switch on *Keep USB and wireless debugging on while locked* in
   Iqal's Settings (only while nothing is locked). Debugging cannot open a lock.

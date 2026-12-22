@@ -42,16 +42,18 @@ you copy or share it yourself. On the phone it uses:
   leave the place: for this, the place's position is given to Google Play
   services on the phone, under
   [Google's privacy policy](https://policies.google.com/privacy);
-- **Chrome settings**: the blocked websites go into Chrome's own block list.
-  When "Block adult content" is on, Chrome looks up website names through
-  CleanBrowsing's family filter (`doh.cleanbrowsing.org`), which refuses adult
-  sites. CleanBrowsing then sees which website names are looked up, under
-  [its own privacy policy](https://cleanbrowsing.org/privacy).
-- **Edge settings**: the blocked websites also go into Edge's own block list. If
-  you use "contains:", "word:" or "search:" rules, Iqal places them in Edge's
-  settings, and the Iqal extension checks page addresses against them on the
-  phone. The addresses are not sent anywhere. The adult filter works in Edge as
-  it does in Chrome.
+- **Edge settings**: the blocked websites go into Edge's own block list. When
+  "Block adult content" is on, Edge looks up website names through a family
+  filter, which refuses adult sites: OpenDNS FamilyShield
+  (`doh.familyshield.opendns.com`), or Cloudflare's
+  (`family.cloudflare-dns.com`) when OpenDNS does not answer. That service then
+  sees which website names are looked up, under its own privacy policy
+  ([Cisco, which runs OpenDNS](https://www.cisco.com/c/en/us/about/legal/privacy-full.html),
+  [Cloudflare](https://developers.cloudflare.com/1.1.1.1/privacy/public-dns-resolver/)).
+  Blocked websites that do not fit in Edge's list are checked by the Iqal
+  extension, and so are "contains:", "word:" and "search:" rules: Iqal places
+  them in Edge's settings, and the extension compares page addresses with them
+  on the phone. The addresses are not sent anywhere.
 - **the map** for a "while at a place" lock: its pictures come from
   OpenStreetMap. To send them, OpenStreetMap's servers see your internet
   address and which area of the map you look at, under
