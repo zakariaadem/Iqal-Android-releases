@@ -1,6 +1,6 @@
 # Iqal — Privacy Policy
 
-*Last updated: 23 November 2026*
+*Last updated: 22 December 2026*
 
 Iqal is a free, open-source website and app blocker for Windows and Linux. This policy covers the Iqal app and the Iqal browser extension.
 
@@ -47,6 +47,11 @@ you copy or share it yourself. On the phone it uses:
   CleanBrowsing's family filter (`doh.cleanbrowsing.org`), which refuses adult
   sites. CleanBrowsing then sees which website names are looked up, under
   [its own privacy policy](https://cleanbrowsing.org/privacy).
+- **Edge settings**: the blocked websites also go into Edge's own block list. If
+  you use "contains:", "word:" or "search:" rules, Iqal places them in Edge's
+  settings, and the Iqal extension checks page addresses against them on the
+  phone. The addresses are not sent anywhere. The adult filter works in Edge as
+  it does in Chrome.
 - **the map** for a "while at a place" lock: its pictures come from
   OpenStreetMap. To send them, OpenStreetMap's servers see your internet
   address and which area of the map you look at, under
