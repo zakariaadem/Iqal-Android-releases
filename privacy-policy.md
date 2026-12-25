@@ -1,6 +1,6 @@
 # Iqal — Privacy Policy
 
-*Last updated: 22 December 2026*
+*Last updated: 26 December 2026*
 
 Iqal is a free, open-source website and app blocker for Windows and Linux. This policy covers the Iqal app and the Iqal browser extension.
 
@@ -53,7 +53,9 @@ you copy or share it yourself. On the phone it uses:
   Blocked websites that do not fit in Edge's list are checked by the Iqal
   extension, and so are "contains:", "word:" and "search:" rules: Iqal places
   them in Edge's settings, and the extension compares page addresses with them
-  on the phone. The addresses are not sent anywhere.
+  on the phone. The addresses are not sent anywhere. For websites with a daily
+  allowance the extension keeps how long each was used today, on the phone only;
+  it begins again every day.
 - **the map** for a "while at a place" lock: its pictures come from
   OpenStreetMap. To send them, OpenStreetMap's servers see your internet
   address and which area of the map you look at, under
