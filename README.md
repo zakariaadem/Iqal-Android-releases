@@ -5,7 +5,8 @@
 Blocks distracting apps and websites on your phone, with locks that really
 cannot be undone: a password, a long random text, a lock until the phone
 restarts, or a lock while you are at a place. Each block can be on all the
-time, for a while, until a date, or at certain times. Adult content can be
+time, for a while, until a date, or at certain times. Apps and websites can
+also get a number of minutes a day. Adult content can be
 blocked with one switch.
 
 This repository only holds the download. Get the APK from the
@@ -16,7 +17,7 @@ This repository only holds the download. Get the APK from the
 - English and Arabic.
 - Needs **Microsoft Edge** (free, from Play Store) to open websites while a block
   that blocks websites is on.
-- Version 0.4.17.
+- Version 0.4.18.
 
 ## Install
 
